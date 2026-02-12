@@ -7,8 +7,8 @@ spring:
 
   datasource:
     #url: jdbc:sqlserver://localhost:5432/technical_test
-    url: jdbc:sqlserver://192.168.1.7:1433;databaseName=RcbWMSDev;encrypt=true;trustServerCertificate=true
-      username: apiServicioWMS
+      url: jdbc:sqlserver://localhost:1433;databaseName=BankTest;encrypt=true;trustServerCertificate=true
+      username: userTest
       password: 48coOcbl55uKehS0ul
       driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
       hikari:
@@ -20,7 +20,7 @@ spring:
 
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: none
     show-sql: true
     properties:
       hibernate:
